@@ -1,0 +1,71 @@
+method,metric,mean,n_scans,n_scenes
+U,missing_sym_CD,0.024857207874520833,70,280
+U,missing_sym_CD_mm,0.922705106868086,70,280
+U,gap_error_mm,0.6145862006210243,70,280
+U,forward_mm,1.1075431566117742,70,280
+U,terminal_center_mm,3.1355470325490318,70,280
+U,coverage,0.689965069346474,70,280
+U,missing_crowns,0.0,70,280
+O,missing_sym_CD,0.024629772164871704,70,280
+O,missing_sym_CD_mm,0.9142022251070934,70,280
+O,gap_error_mm,0.5784956599281122,70,280
+O,forward_mm,1.1053062842258197,70,280
+O,terminal_center_mm,3.112213819366328,70,280
+O,coverage,0.6941648200022452,70,280
+O,missing_crowns,0.0,70,280
+O+F0 Run 1,missing_sym_CD,0.023678287738142085,70,280
+O+F0 Run 1,missing_sym_CD_mm,0.8788403839047729,70,280
+O+F0 Run 1,gap_error_mm,0.5883967596608818,70,280
+O+F0 Run 1,forward_mm,1.0419113907275865,70,280
+O+F0 Run 1,terminal_center_mm,3.022342927032125,70,280
+O+F0 Run 1,coverage,0.6965963272384067,70,280
+O+F0 Run 1,missing_crowns,0.0,70,280
+O+F0 Run 2,missing_sym_CD,0.023836435915802544,70,280
+O+F0 Run 2,missing_sym_CD_mm,0.8847603056890656,70,280
+O+F0 Run 2,gap_error_mm,0.5876649570230148,70,280
+O+F0 Run 2,forward_mm,1.0485297146398966,70,280
+O+F0 Run 2,terminal_center_mm,3.0371022709081164,70,280
+O+F0 Run 2,coverage,0.6924039599818849,70,280
+O+F0 Run 2,missing_crowns,0.0,70,280
+Mirror,missing_sym_CD,0.029036835272239728,70,280
+Mirror,missing_sym_CD_mm,1.0800063602156342,70,280
+Mirror,gap_error_mm,0.7815397864317902,70,280
+Mirror,forward_mm,0.9914822683977835,70,280
+Mirror,terminal_center_mm,2.671665682057273,70,280
+Mirror,coverage,0.37586024497531756,70,280
+Mirror,missing_crowns,0.0,70,280
+Template,missing_sym_CD,0.03079935152956896,70,280
+Template,missing_sym_CD_mm,1.1447409153885002,70,280
+Template,gap_error_mm,0.82260162351919,70,280
+Template,forward_mm,1.096444949697664,70,280
+Template,terminal_center_mm,3.0704749882211178,70,280
+Template,coverage,0.4277358065124931,70,280
+Template,missing_crowns,0.0,70,280
+SnowflakeNet Run 1,missing_sym_CD,0.037200695034730766,70,280
+SnowflakeNet Run 1,missing_sym_CD_mm,1.3835974840884238,70,280
+SnowflakeNet Run 1,gap_error_mm,0.37883161540379495,70,280
+SnowflakeNet Run 1,forward_mm,1.5578270589242853,70,280
+SnowflakeNet Run 1,terminal_center_mm,3.795626276947637,70,280
+SnowflakeNet Run 1,coverage,0.4624797318750136,70,280
+SnowflakeNet Run 1,missing_crowns,0.0,70,280
+SnowflakeNet Run 2,missing_sym_CD,0.027470405295499385,70,280
+SnowflakeNet Run 2,missing_sym_CD_mm,1.0199653492106466,70,280
+SnowflakeNet Run 2,gap_error_mm,0.34314907860691746,70,280
+SnowflakeNet Run 2,forward_mm,1.167396400902386,70,280
+SnowflakeNet Run 2,terminal_center_mm,2.957049628493121,70,280
+SnowflakeNet Run 2,coverage,0.6286925670203853,70,280
+SnowflakeNet Run 2,missing_crowns,0.0,70,280
+SeedFormer Run 1,missing_sym_CD,0.029101564018094526,70,280
+SeedFormer Run 1,missing_sym_CD_mm,1.08159393375759,70,280
+SeedFormer Run 1,gap_error_mm,0.3732013526547504,70,280
+SeedFormer Run 1,forward_mm,1.2770907754371734,70,280
+SeedFormer Run 1,terminal_center_mm,3.147970989897153,70,280
+SeedFormer Run 1,coverage,0.6071728191156031,70,280
+SeedFormer Run 1,missing_crowns,0.0,70,280
+SeedFormer Run 2,missing_sym_CD,0.03258699188791899,70,280
+SeedFormer Run 2,missing_sym_CD_mm,1.210954073768419,70,280
+SeedFormer Run 2,gap_error_mm,0.18446322673783463,70,280
+SeedFormer Run 2,forward_mm,1.4416832994152733,70,280
+SeedFormer Run 2,terminal_center_mm,3.539167430842185,70,280
+SeedFormer Run 2,coverage,0.545780420021987,70,280
+SeedFormer Run 2,missing_crowns,0.0,70,280

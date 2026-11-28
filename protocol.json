@@ -1,0 +1,72 @@
+{
+  "evaluation": "IOSLandmarks-1k",
+  "source_release_doi": "10.5281/zenodo.17281325",
+  "n_scans": 70,
+  "scenes_per_scan": 4,
+  "n_scenes": 280,
+  "input_points": 2048,
+  "completion_points": 16384,
+  "simulated_missing_fdi": [
+    [
+      15,
+      16,
+      17
+    ],
+    [
+      14,
+      15,
+      16,
+      17
+    ],
+    [
+      25,
+      26,
+      27
+    ],
+    [
+      24,
+      25,
+      26,
+      27
+    ]
+  ],
+  "normalization": {
+    "center": "visible centroid",
+    "radius": "maximum distance from visible centroid",
+    "rotation": "rigid, estimated from visible points and training-derived templates"
+  },
+  "paired_bootstrap": {
+    "unit": "scan",
+    "seed": 20261126,
+    "draws": 10000,
+    "interval_quantiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "primary": {
+    "comparator": "U",
+    "candidate": "O+F0 Run 1",
+    "head_seed": 2026112601,
+    "metric": "missing_sym_CD",
+    "decision": "lower limit of the two-sided 95% relative reduction interval exceeds zero"
+  },
+  "sensitivity": {
+    "candidate": "O+F0 Run 2",
+    "head_seed": 2026112602
+  },
+  "portable_F0": {
+    "input_features": 39,
+    "hidden_width": 36,
+    "activation": "tanh",
+    "learned_parameters": 1551,
+    "smooth_displacement_cap_normalized": 0.025
+  },
+  "development": {
+    "name": "Poseidon3D",
+    "source_doi": "10.5281/zenodo.15608906",
+    "n_scans": 38
+  },
+  "records": "Original protocol and prediction manifests are identified by SHA-256 in docs/archive-checksums.md."
+}
+

@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.npz
+*.npy
+*.pth
+*.pt
+*.obj
+*.ply
+*.stl
+*.vtp
+
