@@ -3,7 +3,7 @@
 The deposited CSV files contain aggregated results from the archived IOSLandmarks-1k evaluation. There are no patient, scan, or scene identifiers in these files. Official public sources provide the original scans under their own terms.
 
 - [IOSLandmarks-1k release used for external evaluation](https://doi.org/10.5281/zenodo.17281325).
-- [Poseidon3D release used for development](https://doi.org/10.5281/zenodo.15608906).
+- [Poseidon3D release used for development](https://zenodo.org/records/15608906).
 - [Teeth3DS project data and access instructions for training and development](https://crns-smartvision.github.io/teeth3ds/).
 - [AdaPoinTr original work](https://doi.org/10.1109/TPAMI.2023.3309253).
 - [Bioengineering data and code guidelines](https://www.mdpi.com/journal/bioengineering/instructions#data-deposit).
